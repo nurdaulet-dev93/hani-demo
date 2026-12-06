@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hani — кондитерская в Уральске · демо-сайт</title>
+  <meta name="description" content="Демо-сайт кондитерской hani в Уральске: торты, чизкейки, синнабоны и кофе. Четыре адреса, работа с 09:00 до 23:00, доставка. Пример сайта, не официальная страница.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f7efe4">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="hani — демо-сайт">
+  <meta property="og:title" content="hani — кондитерская в Уральске · демо-сайт">
+  <meta property="og:description" content="Торты, чизкейки, синнабоны и кофе. Четыре адреса в Уральске. Демо-версия сайта.">
+  <link rel="canonical" href="https://nurdaulet-dev93.github.io/hani-demo/">
+  <meta property="og:image" content="https://nurdaulet-dev93.github.io/hani-demo/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="hani — кондитерская в Уральске. Демо-сайт.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-head" id="top">
+    <div class="wrap site-head__inner">
+      <a class="brand" href="#top">
+        <span class="brand__name">hani</span>
+        <span class="brand__meta">кондитерская<span>демо · уральск</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <p class="site-nav__head">hani · демо-сайт · Уральск</p>
+        <div class="site-nav__links">
+          <a href="#menu"><span>01</span>меню</a>
+          <a href="#showcase"><span>02</span>витрина</a>
+          <a href="#branches"><span>03</span>адреса</a>
+          <a href="#delivery"><span>04</span>доставка</a>
+        </div>
+        <div class="site-nav__foot">
+          <address>Сырыма Датова, 30/1<br>Уральск · ежедневно 09:00–23:00</address>
+          <a class="btn btn--berry" href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B5%D0%BD%D1%8E%20%D0%B8%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7." target="_blank" rel="noopener noreferrer">Написать в WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+
+      <div class="site-head__tools">
+        <p class="open-line" data-open-status aria-live="polite">Ежедневно 09:00–23:00</p>
+        <a class="btn btn--dark btn--head" href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B5%D0%BD%D1%8E%20%D0%B8%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7." target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero__meta">
+          <span>кондитерская · Уральск</span>
+          <span>4 адреса в городе</span>
+          <span><a href="https://2gis.kz/uralsk/firm/70000001090465043" target="_blank" rel="noopener noreferrer">4,8 на 2ГИС ↗</a></span>
+        </div>
+
+        <div class="hero__grid">
+          <div class="hero__copy reveal">
+            <h1 class="hero__title" id="hero-title">
+              <span>Кусочек</span>
+              <em>на счастье.</em>
+            </h1>
+            <p class="hero__lead">Торты, чизкейки и синнабоны в четырёх кондитерских Уральска. Заходите за кусочком — или заказывайте торт к празднику.</p>
+            <p class="hero__sub">Каждый день с 9 утра до 11 вечера. Свежая витрина, кофе с собой и десерты, которые не стыдно принести в гости.</p>
+            <div class="hero__actions">
+              <a class="btn btn--dark" href="#menu">Смотреть меню <span aria-hidden="true">↓</span></a>
+              <a class="btn btn--line" href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B5%D0%BD%D1%8E%20%D0%B8%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.34M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.22-3.74.99 1-3.65-.23-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.45 6.6 2.02 12.05 2.02c2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.89 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41Z"/></svg>
+                Написать
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero__stack reveal">
+            <div class="hero__card hero__card--main">
+              <img src="assets/img/cake-blackcurrant.webp" width="900" height="900" alt="Торт «Чёрная смородина» с ягодным кремом" fetchpriority="high" decoding="async">
+              <figcaption>
+                <span class="hero__card-name">Чёрная смородина</span>
+                <span class="hero__card-price">10 200 ₸</span>
+              </figcaption>
+            </div>
+
+            <div class="hero__card hero__card--small">
+              <img src="assets/img/dessert-moti-berry.webp" width="900" height="900" alt="Моти-чизкейк с черникой" decoding="async">
+              <figcaption>
+                <span class="hero__card-name">Моти чизкейк</span>
+                <span class="hero__card-price">2 100 ₸</span>
+              </figcaption>
+            </div>
+
+            <p class="hero__seal" aria-hidden="true">
+              <span>рейтинг</span>
+              <strong>4,8</strong>
+              <span>на 2ГИС</span>
+            </p>
+            <p class="hero__note" aria-hidden="true">цены — по каталогу hani</p>
+          </figure>
+        </div>
+
+        <div class="hero__strip">
+          <div><span>кондитерских</span><strong>4 адреса</strong></div>
+          <div><span>каждый день</span><strong>09:00–23:00</strong></div>
+          <div><span>доставка</span><strong>до 22:30</strong></div>
+          <div><span>торты на заказ</span><strong>от 4 200 ₸</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span>свежая витрина</span><span>торты на заказ</span><span>синнабоны</span><span>моти-чизкейк</span><span>кофе с собой</span><span>бенто на двоих</span><span>доставка до 22:30</span>
+        </div>
+        <div class="ticker__group">
+          <span>свежая витрина</span><span>торты на заказ</span><span>синнабоны</span><span>моти-чизкейк</span><span>кофе с собой</span><span>бенто на двоих</span><span>доставка до 22:30</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="manifest" id="about" aria-labelledby="manifest-title">
+      <div class="wrap manifest__grid">
+        <p class="eyebrow reveal">01 / о hani</p>
+        <div class="manifest__main">
+          <h2 class="display reveal" id="manifest-title">Не ждите<br><em>повода.</em></h2>
+
+          <div class="manifest__cols">
+            <p class="manifest__lead reveal">hani — кондитерская, в которую заходят за кусочком, а уходят с тортом.</p>
+            <div class="manifest__text reveal">
+              <p>Четыре точки в Уральске: две на Сырыма Датова, одна на Курмангалиева и одна в Астане. Витрина обновляется каждый день — от классического Наполеона до моти-чизкейков и синнабонов.</p>
+              <p>Торт на день рождения, бенто на двоих или десерт к кофе — можно забрать самому или заказать доставку. Если не знаете, что выбрать, спросите: подскажем.</p>
+              <ul class="plus-list">
+                <li>торты на заказ</li>
+                <li>бенто</li>
+                <li>десерты</li>
+                <li>напитки</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="rating-card reveal">
+            <p class="rating-card__num">4,8<small> / 5</small></p>
+            <p class="rating-card__text"><strong>средняя оценка гостей</strong>2ГИС · 4 филиала · Уральск</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-top">
+          <p class="eyebrow eyebrow--light reveal">02 / меню</p>
+          <div class="section-top__right reveal">
+            <span class="pill">демо-меню</span>
+            <p>Позиции и цены — из открытого каталога hani и могут меняться. Актуальное меню уточняйте у кондитерской.</p>
+          </div>
+        </div>
+
+        <h2 class="display display--light reveal" id="menu-title">меню<span class="dot">.</span></h2>
+
+        <div class="menu__layout">
+          <div class="menu__aside reveal">
+            <div class="menu-tabs" role="tablist" aria-label="Разделы меню">
+              <button class="menu-tab is-active" id="tab-cakes" type="button" role="tab" aria-selected="true" aria-controls="panel-cakes" tabindex="0" data-menu-tab="cakes">
+                <span class="menu-tab__num">01</span><span class="menu-tab__name">торты</span><span class="menu-tab__count">10</span>
+              </button>
+              <button class="menu-tab" id="tab-desserts" type="button" role="tab" aria-selected="false" aria-controls="panel-desserts" tabindex="-1" data-menu-tab="desserts">
+                <span class="menu-tab__num">02</span><span class="menu-tab__name">десерты</span><span class="menu-tab__count">08</span>
+              </button>
+              <button class="menu-tab" id="tab-drinks" type="button" role="tab" aria-selected="false" aria-controls="panel-drinks" tabindex="-1" data-menu-tab="drinks">
+                <span class="menu-tab__num">03</span><span class="menu-tab__name">напитки</span><span class="menu-tab__count">06</span>
+              </button>
+            </div>
+
+            <figure class="menu__photo">
+              <img src="assets/img/cake-milka.webp" width="900" height="900" alt="Торт «Милка» с шоколадом и голубикой" loading="lazy" decoding="async">
+              <figcaption>торт «Милка» · фото hani</figcaption>
+            </figure>
+          </div>
+
+          <div class="menu__panels">
+            <div class="menu-panel" id="panel-cakes" role="tabpanel" aria-labelledby="tab-cakes" tabindex="0" data-menu-panel="cakes">
+              <ul class="dish-list">
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Наполеон Средний</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">7 300 ₸</span></div>
+                  <p class="dish__desc">слоёный, с заварным кремом</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Молочная девочка</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">7 400 ₸</span></div>
+                  <p class="dish__desc">тонкие коржи и сливочный крем</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Торт Милка Средний</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">9 700 ₸</span></div>
+                  <p class="dish__desc">шоколад, крем и голубика</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Красный бархат Средний</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">8 200 ₸</span></div>
+                  <p class="dish__desc">бисквит и крем-чиз</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Чёрная смородина</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">10 200 ₸</span></div>
+                  <p class="dish__desc">ягодный торт с нежным кремом</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Пирог с тары</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">6 200 ₸</span></div>
+                  <p class="dish__desc">песочная основа и ореховая карамель</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Кусочек «Чёрная смородина»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 490 ₸</span></div>
+                  <p class="dish__desc">ягодный, с нежным кремом</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Кусочек «Милка»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 590 ₸</span></div>
+                  <p class="dish__desc">шоколадный, с голубикой</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Кусочек «Клубничная Молочная девочка»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 590 ₸</span></div>
+                  <p class="dish__desc">клубника и сливочный крем</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Бенто</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">от 4 200 ₸</span></div>
+                  <p class="dish__desc">маленький торт на двоих</p>
+                </li>
+              </ul>
+            </div>
+
+            <div class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" tabindex="0" data-menu-panel="desserts" hidden>
+              <ul class="dish-list">
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Моти чизкейк</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">2 100 ₸</span></div>
+                  <p class="dish__desc">черника, фисташка или шоколад</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Синнабон</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 590 ₸</span></div>
+                  <p class="dish__desc">смородина, вишня или фисташка</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Тирамису</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 690 ₸</span></div>
+                  <p class="dish__desc">классический, с какао</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Круассан фисташковый</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 690 ₸</span></div>
+                  <p class="dish__desc">в белом шоколаде</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Тарталетка карамель-чиз</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 190 ₸</span></div>
+                  <p class="dish__desc">карамель и сливочный сыр</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Корпусный десерт «Фисташка»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">2 490 ₸</span></div>
+                  <p class="dish__desc">мусс и хрустящий слой</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Кусочек торта</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">от 1 490 ₸</span></div>
+                  <p class="dish__desc">спросите, что свежее сегодня</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Десерт «Красный бархат»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 250 ₸</span></div>
+                  <p class="dish__desc">бисквит, крем-чиз и ягоды</p>
+                </li>
+              </ul>
+            </div>
+
+            <div class="menu-panel" id="panel-drinks" role="tabpanel" aria-labelledby="tab-drinks" tabindex="0" data-menu-panel="drinks" hidden>
+              <ul class="dish-list">
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Лимонад «Малина»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 290 ₸</span></div>
+                  <p class="dish__desc">ягодный, со льдом</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Лимонад «Цитрус»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 290 ₸</span></div>
+                  <p class="dish__desc">свежий, с цитрусом</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Лимонад «Облепиха»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 290 ₸</span></div>
+                  <p class="dish__desc">ягодный, с облепихой</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Лимонад «Мохито»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">1 290 ₸</span></div>
+                  <p class="dish__desc">мята и лайм</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Bubble Tea «Pink Sky»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">2 190 ₸</span></div>
+                  <p class="dish__desc">с тапиокой и льдом</p>
+                </li>
+                <li class="dish">
+                  <div class="dish__row"><h3 class="dish__name">Bubble Tea «Caramel Coffee»</h3><span class="dish__dots" aria-hidden="true"></span><span class="dish__price">2 190 ₸</span></div>
+                  <p class="dish__desc">кофейный, с тапиокой</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu__foot reveal">
+          <p>Цены в тенге · размеры порций могут отличаться. Это демо-версия: актуальные позиции и стоимость уточняйте в кондитерской или в WhatsApp.</p>
+          <a class="btn btn--berry" href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%B0%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D0%BC%D0%B5%D0%BD%D1%8E%20%D0%B8%20%D1%86%D0%B5%D0%BD%D1%8B." target="_blank" rel="noopener noreferrer">Спросить меню <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase" id="showcase" aria-labelledby="showcase-title">
+      <div class="wrap">
+        <div class="section-top">
+          <p class="eyebrow reveal">03 / витрина</p>
+          <p class="section-top__right reveal">фото — официальный каталог hani</p>
+        </div>
+
+        <div class="showcase__head">
+          <h2 class="display reveal" id="showcase-title">Сначала<br><em>глазами.</em></h2>
+          <a class="btn btn--line reveal" href="https://www.instagram.com/hani.uralsk/" target="_blank" rel="noopener noreferrer">@hani.uralsk <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="showcase__grid">
+          <button class="tile reveal" type="button" data-gallery data-full="assets/img/cake-blackcurrant.webp" data-caption="Торт «Чёрная смородина» — фото из каталога hani">
+            <img src="assets/img/cake-blackcurrant.webp" width="900" height="900" alt="Торт «Чёрная смородина» с розовым кремом" loading="lazy" decoding="async">
+            <span class="tile__info"><span class="tile__name">Чёрная смородина</span><span class="tile__price">10 200 ₸</span></span>
+            <span class="tile__tag">торт · открыть фото</span>
+          </button>
+
+          <button class="tile reveal" type="button" data-gallery data-full="assets/img/dessert-moti-berry.webp" data-caption="Моти-чизкейк с черникой — фото из каталога hani">
+            <img src="assets/img/dessert-moti-berry.webp" width="900" height="900" alt="Моти-чизкейк с черникой" loading="lazy" decoding="async">
+            <span class="tile__info"><span class="tile__name">Моти чизкейк</span><span class="tile__price">2 100 ₸</span></span>
+            <span class="tile__tag">десерт · открыть фото</span>
+          </button>
+
+          <button class="tile reveal" type="button" data-gallery data-full="assets/img/dessert-sinnabon-pistachio.webp" data-caption="Синнабон с фисташкой — фото из каталога hani">
+            <img src="assets/img/dessert-sinnabon-pistachio.webp" width="900" height="900" alt="Синнабон с фисташковым кремом и ягодами" loading="lazy" decoding="async">
+            <span class="tile__info"><span class="tile__name">Синнабон</span><span class="tile__price">1 590 ₸</span></span>
+            <span class="tile__tag">выпечка · открыть фото</span>
+          </button>
+
+          <button class="tile reveal" type="button" data-gallery data-full="assets/img/drink-lemonade.webp" data-caption="Лимонад с цитрусом — фото из каталога hani">
+            <img src="assets/img/drink-lemonade.webp" width="900" height="900" alt="Лимонад с цитрусом и льдом" loading="lazy" decoding="async">
+            <span class="tile__info"><span class="tile__name">Лимонад</span><span class="tile__price">1 290 ₸</span></span>
+            <span class="tile__tag">напиток · открыть фото</span>
+          </button>
+
+          <button class="tile reveal" type="button" data-gallery data-full="assets/img/dessert-croissant.webp" data-caption="Фисташковый круассан — фото из каталога hani">
+            <img src="assets/img/dessert-croissant.webp" width="900" height="900" alt="Круассан с фисташковой начинкой" loading="lazy" decoding="async">
+            <span class="tile__info"><span class="tile__name">Круассан</span><span class="tile__price">1 690 ₸</span></span>
+            <span class="tile__tag">выпечка · открыть фото</span>
+          </button>
+
+          <button class="tile reveal" type="button" data-gallery data-full="assets/img/cake-tary.webp" data-caption="Пирог с тары — фото из каталога hani">
+            <img src="assets/img/cake-tary.webp" width="900" height="900" alt="Пирог с тары с карамельным слоем" loading="lazy" decoding="async">
+            <span class="tile__info"><span class="tile__name">Пирог с тары</span><span class="tile__price">6 200 ₸</span></span>
+            <span class="tile__tag">торт · открыть фото</span>
+          </button>
+        </div>
+
+        <p class="showcase__note">Фотографии взяты из официального каталога hani и 2ГИС. В демо-версии их можно заменить на актуальные снимки витрины. Нажмите на карточку, чтобы открыть фото крупнее.</p>
+      </div>
+    </section>
+
+    <section class="interlude" aria-labelledby="interlude-quote">
+      <p class="interlude__stamp">фото гостя · 2ГИС</p>
+      <blockquote class="interlude__quote">
+        <p id="interlude-quote">«Наполеон,<br>который помнят».</p>
+        <cite>Уральск · Сырыма Датова, 30/1</cite>
+      </blockquote>
+    </section>
+
+    <section class="branches" id="branches" aria-labelledby="branches-title">
+      <div class="wrap">
+        <div class="section-top">
+          <p class="eyebrow reveal">04 / адреса</p>
+          <p class="section-top__right reveal">ежедневно 09:00–23:00 · без выходных</p>
+        </div>
+
+        <div class="branches__intro">
+          <h2 class="display reveal" id="branches-title">Четыре<br><em>точки.</em></h2>
+          <p class="reveal">Выберите ближайшую — или ту, где сегодня свежий Наполеон. Все кондитерские работают с 9 утра до 11 вечера.</p>
+        </div>
+
+        <div class="branch-grid">
+          <article class="branch reveal">
+            <div class="branch__top">
+              <span class="branch__num">01</span>
+              <span class="branch__tag">главная</span>
+            </div>
+            <h3 class="branch__name">Сырыма Датова,<br>30/1</h3>
+            <p class="branch__hours"><span>ежедневно</span><strong>09:00–23:00</strong></p>
+            <div class="branch__links">
+              <a href="https://2gis.kz/uralsk/firm/70000001090465043" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                2ГИС
+              </a>
+              <a href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%D0%B9%D1%82%D0%B8." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <button type="button" data-copy="Сырыма Датова, 30/1, Уральск">скопировать адрес</button>
+            </div>
+          </article>
+
+          <article class="branch reveal">
+            <div class="branch__top">
+              <span class="branch__num">02</span>
+            </div>
+            <h3 class="branch__name">Курмангалиева,<br>17</h3>
+            <p class="branch__hours"><span>ежедневно</span><strong>09:00–23:00</strong></p>
+            <div class="branch__links">
+              <a href="https://2gis.kz/uralsk/firm/70000001090465043" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                2ГИС
+              </a>
+              <a href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%D0%B9%D1%82%D0%B8." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <button type="button" data-copy="Курмангалиева, 17, Уральск">скопировать адрес</button>
+            </div>
+          </article>
+
+          <article class="branch reveal">
+            <div class="branch__top">
+              <span class="branch__num">03</span>
+            </div>
+            <h3 class="branch__name">мкр. Астана,<br>3/1</h3>
+            <p class="branch__hours"><span>ежедневно</span><strong>09:00–23:00</strong></p>
+            <div class="branch__links">
+              <a href="https://2gis.kz/uralsk/firm/70000001090465043" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                2ГИС
+              </a>
+              <a href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%D0%B9%D1%82%D0%B8." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <button type="button" data-copy="мкр. Астана, 3/1, Уральск">скопировать адрес</button>
+            </div>
+          </article>
+
+          <article class="branch reveal">
+            <div class="branch__top">
+              <span class="branch__num">04</span>
+            </div>
+            <h3 class="branch__name">Сырыма Датова,<br>30</h3>
+            <p class="branch__hours"><span>ежедневно</span><strong>09:00–23:00</strong></p>
+            <div class="branch__links">
+              <a href="https://2gis.kz/uralsk/firm/70000001090465043" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                2ГИС
+              </a>
+              <a href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%D0%B9%D1%82%D0%B8." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <button type="button" data-copy="Сырыма Датова, 30, Уральск">скопировать адрес</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="map-panel reveal">
+          <span class="map-panel__label">hani · схема</span>
+          <svg class="map-panel__svg" viewBox="0 0 1200 400" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
+            <rect width="1200" height="400" fill="#eedcc4"/>
+            <g fill="#f6ead9" stroke="#e3cfb6" stroke-width="1">
+              <rect x="40" y="34" width="120" height="52" rx="3"/>
+              <rect x="186" y="34" width="166" height="52" rx="3"/>
+              <rect x="382" y="34" width="126" height="52" rx="3"/>
+              <rect x="534" y="34" width="182" height="52" rx="3"/>
+              <rect x="742" y="34" width="100" height="52" rx="3"/>
+              <rect x="866" y="34" width="150" height="52" rx="3"/>
+              <rect x="1042" y="34" width="120" height="52" rx="3"/>
+              <rect x="40" y="126" width="148" height="58" rx="3"/>
+              <rect x="212" y="126" width="92" height="58" rx="3"/>
+              <rect x="328" y="126" width="160" height="58" rx="3"/>
+              <rect x="512" y="126" width="120" height="58" rx="3"/>
+              <rect x="656" y="126" width="146" height="58" rx="3"/>
+              <rect x="826" y="126" width="92" height="58" rx="3"/>
+              <rect x="942" y="126" width="168" height="58" rx="3"/>
+              <rect x="40" y="224" width="110" height="62" rx="3"/>
+              <rect x="174" y="224" width="144" height="62" rx="3"/>
+              <rect x="342" y="224" width="98" height="62" rx="3"/>
+              <rect x="464" y="224" width="160" height="62" rx="3"/>
+              <rect x="648" y="224" width="118" height="62" rx="3"/>
+              <rect x="790" y="224" width="154" height="62" rx="3"/>
+              <rect x="968" y="224" width="142" height="62" rx="3"/>
+            </g>
+            <path d="M0 342c150-18 214 40 356 26s214-52 360-30 258 44 484 18v44H0z" fill="#c8d3ba"/>
+            <g stroke="#faf2e6" stroke-width="16" stroke-linecap="round">
+              <path d="M0 104h1200"/>
+              <path d="M0 204h1200"/>
+              <path d="M0 306h1200"/>
+              <path d="M166 0v400"/>
+              <path d="M424 0v400"/>
+              <path d="M720 0v400"/>
+              <path d="M984 0v400"/>
+            </g>
+            <g stroke="#d8bfa3" stroke-width="1" stroke-dasharray="5 8">
+              <path d="M0 104h1200"/>
+              <path d="M0 204h1200"/>
+              <path d="M0 306h1200"/>
+              <path d="M166 0v400"/>
+              <path d="M424 0v400"/>
+              <path d="M720 0v400"/>
+              <path d="M984 0v400"/>
+            </g>
+            <g fill="#dfe5cf" stroke="#c5cfb2" stroke-width="1">
+              <circle cx="590" cy="158" r="30"/>
+              <circle cx="878" cy="262" r="38"/>
+            </g>
+            <g fill="none" stroke="#d3bda4" stroke-width="1.4">
+              <path d="M300 330l46-28 38 16 44-30"/>
+              <path d="M760 60l34 20 40-10 30 18"/>
+            </g>
+          </svg>
+
+          <span class="pin pin--1" aria-hidden="true"><span class="pin__dot">01</span><span>Сырыма Датова, 30/1</span></span>
+          <span class="pin pin--2" aria-hidden="true"><span class="pin__dot">02</span><span>Курмангалиева, 17</span></span>
+          <span class="pin pin--3" aria-hidden="true"><span class="pin__dot">03</span><span>Астана, 3/1</span></span>
+          <span class="pin pin--4" aria-hidden="true"><span class="pin__dot">04</span><span>Сырыма Датова, 30</span></span>
+
+          <p class="map-panel__caption"><span>схема расположения · не карта</span><span><a href="https://2gis.kz/uralsk/firm/70000001090465043" target="_blank" rel="noopener noreferrer">маршрут в 2ГИС ↗</a></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="delivery" id="delivery" aria-labelledby="delivery-title">
+      <div class="wrap">
+        <div class="section-top">
+          <p class="eyebrow reveal">05 / доставка</p>
+          <p class="section-top__right reveal">Яндекс Еда · Wolt · Chocofood</p>
+        </div>
+
+        <div class="delivery__grid">
+          <div>
+            <h2 class="display reveal" id="delivery-title">До самого<br><em>вечера.</em></h2>
+            <p class="delivery__lead reveal">Привезём торт домой, в офис или на праздник. Заказ принимаем до 22:30 — успеете даже после работы.</p>
+
+            <div class="delivery__stats reveal">
+              <div class="stat"><strong>до 22:30</strong><span>приём заказов на доставку</span></div>
+              <div class="stat"><strong>от 10 000 ₸</strong><span>бесплатная доставка по городу</span></div>
+              <div class="stat"><strong>−15%</strong><span>на торт в день рождения</span></div>
+            </div>
+
+            <div class="partners reveal" aria-label="Сервисы доставки">
+              <span class="partner">Яндекс Еда</span>
+              <span class="partner">Wolt</span>
+              <span class="partner">Chocofood</span>
+            </div>
+
+            <div class="steps reveal">
+              <div class="step"><span class="step__num">01</span><strong>Выберите</strong><p>Торт, бенто или десерты на витрине.</p></div>
+              <div class="step"><span class="step__num">02</span><strong>Напишите</strong><p>В WhatsApp или закажите в приложении.</p></div>
+              <div class="step"><span class="step__num">03</span><strong>Заберите</strong><p>Сами в кондитерской или с доставкой.</p></div>
+            </div>
+          </div>
+
+          <div class="delivery__aside">
+            <aside class="delivery__card reveal">
+            <h3>Соберём заказ<br>к вашему столу.</h3>
+            <p>Напишите, на какую дату и сколько гостей. Подскажем размер торта, вкусы и оформление — и рассчитаем доставку.</p>
+            <a class="btn btn--berry" href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%B8%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D0%BE%D1%80%D1%82." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.34M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.22-3.74.99 1-3.65-.23-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.45 6.6 2.02 12.05 2.02c2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.89 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41Z"/></svg>
+              Написать в WhatsApp
+            </a>
+            <p class="delivery__card-note">Условия доставки и скидок — по открытым данным hani. Актуальные уточняйте у кондитерской.</p>
+            </aside>
+
+            <div class="delivery__mini reveal">
+              <figure class="delivery__mini-item">
+                <img src="assets/img/cake-molochnaya.webp" width="900" height="900" alt="Торт «Молочная девочка» со сгущённым кремом" loading="lazy" decoding="async">
+                <figcaption><span>Молочная девочка</span><span>7 400 ₸</span></figcaption>
+              </figure>
+              <figure class="delivery__mini-item">
+                <img src="assets/img/dessert-tart.webp" width="900" height="900" alt="Тарталетка карамель-чиз с шоколадной глазурью" loading="lazy" decoding="async">
+                <figcaption><span>Тарталетка</span><span>1 190 ₸</span></figcaption>
+              </figure>
+              <p class="delivery__mini-note">фото из каталога hani · заменим на актуальные</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit__grid">
+        <div class="visit__copy">
+          <p class="eyebrow reveal">06 / контакты</p>
+          <h2 class="display reveal" id="visit-title">Заходите<br><em>на сладкое.</em></h2>
+          <p class="visit__lead reveal">Главная кондитерская — на Сырыма Датова, 30/1. Если не нашли вход или хотите уточнить наличие торта, напишите или позвоните.</p>
+
+          <dl class="hours reveal">
+            <div class="hours__row"><dt>понедельник — воскресенье</dt><dd>09:00–23:00</dd></div>
+            <div class="hours__row"><dt>доставка</dt><dd>до 22:30</dd></div>
+          </dl>
+
+          <div class="visit__actions reveal">
+            <a class="btn btn--dark" href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%D0%B9%D1%82%D0%B8." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.34M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.22-3.74.99 1-3.65-.23-.37a9.86 9.86 0 0 1-1.51-5.26C2.17 6.45 6.6 2.02 12.05 2.02c2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.89 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41Z"/></svg>
+              WhatsApp
+            </a>
+            <a class="btn btn--line" href="tel:+77084850101">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+              Позвонить
+            </a>
+            <a class="btn btn--line" href="https://www.instagram.com/hani.uralsk/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-card reveal">
+          <p class="contact-card__eyebrow">hani · главная кондитерская</p>
+          <a class="contact-card__phone" href="tel:+77084850101">+7 708 485 01 01</a>
+          <p class="contact-card__addr">Сырыма Датова, 30/1<br>Уральск · ежедневно 09:00–23:00</p>
+          <div class="contact-card__links">
+            <a class="btn btn--cream" href="https://2gis.kz/uralsk/firm/70000001090465043" target="_blank" rel="noopener noreferrer">Маршрут в 2ГИС <span aria-hidden="true">↗</span></a>
+            <button class="btn btn--cream" type="button" data-copy="Сырыма Датова, 30/1, Уральск">Скопировать адрес</button>
+            <a class="btn btn--cream" href="https://www.instagram.com/hani.uralsk/" target="_blank" rel="noopener noreferrer">@hani.uralsk <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--cream" href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%82%D0%BE%D1%80%D1%82%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7." target="_blank" rel="noopener noreferrer">Торт на заказ <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="contact-card__note">Неофициальная демо-версия сайта. Меню и цены — по открытому каталогу hani и могут меняться; актуальную информацию уточняйте у кондитерской.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="site-foot__top">
+        <a class="brand brand--foot" href="#top">
+          <span class="brand__name">hani</span>
+          <span class="brand__meta">кондитерская<span>уральск · демо</span></span>
+        </a>
+        <nav class="site-foot__nav" aria-label="Навигация в подвале">
+          <a href="#menu">меню</a>
+          <a href="#showcase">витрина</a>
+          <a href="#branches">адреса</a>
+          <a href="#delivery">доставка</a>
+          <a href="https://2gis.kz/uralsk/firm/70000001090465043" target="_blank" rel="noopener noreferrer">2ГИС ↗</a>
+          <a href="https://www.instagram.com/hani.uralsk/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </nav>
+        <a class="to-top" href="#top">наверх ↑</a>
+      </div>
+
+      <p class="site-foot__word" aria-hidden="true">hani</p>
+
+      <div class="site-foot__bottom">
+        <p>© 2026 · демо-сайт кондитерской hani · Уральск</p>
+        <p>Неофициальная демо-версия, подготовленная как пример. Не является сайтом hani. Меню и цены — по открытому каталогу hani и могут меняться; актуальные данные уточняйте у кондитерской. Фото: официальный каталог hani и 2ГИС.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="order-bar" aria-label="Быстрые действия">
+    <a class="btn btn--line" href="#menu">Меню</a>
+    <a class="btn btn--berry" href="https://wa.me/77084850101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE-%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20hani.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B5%D0%BD%D1%8E%20%D0%B8%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7." target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox__top">
+      <span class="lightbox__count" id="lightbox-count">01 / 06</span>
+      <button class="lightbox__close" type="button" data-lightbox-close>закрыть ×</button>
+    </div>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <div class="lightbox__nav">
+      <button class="lightbox__btn" type="button" data-lightbox-prev aria-label="Предыдущее фото">←</button>
+      <button class="lightbox__btn" type="button" data-lightbox-next aria-label="Следующее фото">→</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

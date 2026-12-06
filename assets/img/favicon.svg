@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="hani">
+  <rect width="64" height="64" rx="14" fill="#a8274b"/>
+  <circle cx="50" cy="15" r="4" fill="#d9a15f"/>
+  <text x="31" y="47" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-style="italic" font-weight="600" text-anchor="middle" fill="#f7efe4">h</text>
+</svg>
